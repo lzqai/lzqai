@@ -4,6 +4,11 @@ AI 全栈开发工程师，也是独立开发者。我为个人和团队开发 A
 
 [LZQ AI · 个人官网](https://lzqai.com/) · [关于我](https://lzqai.com/about/) · [English](https://lzqai.com/en/)
 
+## 我的开源项目
+
+- **[PickBench for AI](https://github.com/lzqai/pickbench)** · AI 打不开商品链接时，在浏览器里采集你选好的规格、价格和参数，再复制给自己的 AI 做选购分析。[看三件保暖衣的对比示例](https://lzqai.com/blog/pickbench-product-comparison/) · [安装油猴脚本](https://greasyfork.org/zh-CN/scripts/612349)
+- **[Dart Speech Bridge](https://github.com/lzqai/dart-speech-bridge)** · 用这个 Dart SDK 开发会议记录或双语字幕应用。它将录音转成文字，按分段编号对齐译文，保留说话人和时间戳。[官网项目介绍](https://lzqai.com/projects/dart-speech-bridge/) · [离线示例](https://github.com/lzqai/dart-speech-bridge/blob/main/example/quick_start.dart)
+
 ## 我做过的项目
 
 **一小时的录音里，哪句话改了交付日期？**
